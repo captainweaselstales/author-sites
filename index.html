@@ -313,6 +313,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     <div class="def"><b>Gallery</b><span>One browsable room of your house — plates/art, shirts/shop, character index, or reviews. $150 each flat on smaller tiers; all four are included in Premium.</span></div>
     <div class="def"><b>Scene</b><span>One animated picture — a moving image, like a door opening or a portrait drifting.</span></div>
     <div class="def"><b>Voice line</b><span>One short spoken line a reader hears when they tap a picture.</span></div>
+    <div class="def"><b>Analytics</b><span>A hidden visitor counter on your site — visits, where readers came from, country, and device. No names, nothing visible on your pages. $25 setup, or $50 setup plus your first report from us.</span></div>
     <div class="def"><b>Packet</b><span>Your order summary at the bottom of this page, plus a ready-to-copy message naming exactly what you picked and what it costs.</span></div>
     <div class="def"><b>Included</b><span>Already in the tier price. You do not tap or pay extra for included scenes and lines.</span></div>
     <div class="def"><b>Extra</b><span>More scenes or lines than your tier includes. Extras are the only add-ons you pay for.</span></div>
@@ -327,7 +328,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     <p class="sub">Opening week: 30% off the small templates, 25% off the bigger builds, through Dec 29, 2026. Prices are flat — 50% deposit starts work, balance before publish. Deposits are non-refundable once work begins, and there are no refunds on completed or published work.</p>
     <div class="order-steps" aria-label="How to order on this page">
       <div class="order-step"><span class="on">1</span><b>Pick one tier</b><span>Tap “Choose” on one card below. That is your base price, and its included scenes and lines come with it automatically.</span></div>
-      <div class="order-step"><span class="on">2</span><b>Add extras only if you want more</b><span>In Step 2, tap an add-on only for scenes, lines, theme music, or galleries beyond what your tier already includes. Each tap adds that price — galleries are $150 each flat.</span></div>
+      <div class="order-step"><span class="on">2</span><b>Add extras only if you want more</b><span>In Step 2, tap an add-on only for scenes, lines, theme music, or galleries beyond what your tier already includes, or for analytics. Each tap adds that price — galleries are $150 each flat; analytics is $25 setup, or $50 setup plus your first report.</span></div>
       <div class="order-step"><span class="on">3</span><b>Check your packet</b><span>The bar at the bottom and the packet name every item and the total, so you can see exactly what you are ordering.</span></div>
       <div class="order-step"><span class="on">4</span><b>Copy &amp; send</b><span>Copy the inquiry in your packet and email or message it to us. 50% deposit starts work.</span></div>
     </div>
@@ -410,7 +411,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
   <section id="addons" aria-labelledby="addons-h">
     <p class="kicker">Step 2 — add-ons</p>
     <h2 id="addons-h">Extras beyond what's included</h2>
-    <p class="sub"><b>Tap here only if you want more than your tier already includes.</b> Each tap adds that item and that price to your packet and to the bar at the bottom. Tap again to remove it. Included scenes, lines, and galleries are already in your tier price — you are never charged twice for them. <b>Galleries are $150 each flat</b> — no opening-week discount on galleries, and Premium already includes all four.</p>
+    <p class="sub"><b>Tap here only if you want more than your tier already includes.</b> Each tap adds that item and that price to your packet and to the bar at the bottom. Tap again to remove it. Included scenes, lines, and galleries are already in your tier price — you are never charged twice for them. <b>Galleries are $150 each flat</b> — no opening-week discount on galleries, and Premium already includes all four. <b>Analytics is $25 setup, or $50 setup plus your first report</b> — pick one, never both; tapping one unpicks the other.</p>
     <span class="step-tag">Step 2 — tap to add an extra · tap again to remove</span>
     <div class="addons">
       <article class="addon">
@@ -448,6 +449,15 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
           <button class="addon-opt" type="button" aria-pressed="false" data-addon="Shirts/shop gallery" data-price="150" data-kind="gallery"><span class="opt-name">Add shirts/shop gallery<span class="opt-sub" data-gallery-sub>Shirts and shop items, wired to buy</span></span><span class="amt">$150</span></button>
           <button class="addon-opt" type="button" aria-pressed="false" data-addon="Character index" data-price="150" data-kind="gallery"><span class="opt-name">Add character index<span class="opt-sub" data-gallery-sub>Tap a name or portrait, meet the character</span></span><span class="amt">$150</span></button>
           <button class="addon-opt" type="button" aria-pressed="false" data-addon="Reviews gallery" data-price="150" data-kind="gallery"><span class="opt-name">Add reviews gallery<span class="opt-sub" data-gallery-sub>Your reviews, hung where readers browse</span></span><span class="amt">$150</span></button>
+        </div>
+      </article>
+      <article class="addon">
+        <h3>Analytics</h3>
+        <p>Know if anybody's knocking. A hidden visitor counter wired into your site — visits, where readers came from, country, and device. No names, nothing visible on your pages. <b style="color:#f3d9a4">Pick one:</b> setup alone, or setup plus your first report from us reading the numbers plain.</p>
+        <span class="included-pill" data-included-for="analytics"></span>
+        <div class="opts">
+          <button class="addon-opt" type="button" aria-pressed="false" data-addon="Analytics setup" data-price="25" data-kind="analytics"><span class="opt-name">Add analytics setup<span class="opt-sub">Hidden counter wired in — the dashboard is yours</span></span><span class="amt">$25</span></button>
+          <button class="addon-opt" type="button" aria-pressed="false" data-addon="Analytics setup + first report" data-price="50" data-kind="analytics"><span class="opt-name">Add analytics setup + first report<span class="opt-sub">Setup, plus we read your first numbers and report them plain</span></span><span class="amt">$50</span></button>
         </div>
       </article>
     </div>
@@ -503,6 +513,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
         <li><b>Files are yours</b> — you get the site files, and the GitHub repo is transferred to your account.</li>
         <li><b>Domain is yours</b> — registered in your name, under your account.</li>
         <li><b>Email is yours</b> — the contact email on the site is changed to yours.</li>
+        <li><b>Analytics is yours</b> — if you add it, the visitor-counter dashboard is in your name and handed over with the site.</li>
         <li><b>No ties after handoff</b> — we keep no login and no claim on the site. If you later buy an update batch or a quoted rework, you grant access for that job only, and it ends when the job is done.</li>
       </ul>
     </div>
@@ -632,7 +643,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 <footer>
   <div class="wrap">
     <span>Author websites by <b>James Moon with Marlowe</b> (AI co-author, disclosed).</span>
-    <span>Opening week ends Dec 29, 2026: Ready Template $35 (regular $50) · Plus $70 (regular $100) · Front Door $150 (regular $200) · Main Site $637 (regular $850) · Premium $1,125 (regular $1,500) · Opening-week Ready Template &amp; Plus each include 2 scenes + 2 voice lines free · Front Door includes 1 doorway scene + 1 voice line · Main Site includes 4 scenes + 4 voice lines · Premium includes 8 scenes + 8 voice lines + theme music · Extras beyond included: animation $50/scene ($150 pack of 4) · tap audio $25/voice line ($75 pack of 4) · theme music $100 · galleries $150 each flat (plates/art, shirts/shop, character index, reviews — all four included in Premium, smaller tiers add $150 each) · Payment by Cash App to $captweasel19, exact amount only · 50% deposit starts work, balance before publish · Deposits non-refundable once work begins · No refunds on completed/published work · Exact deposit/balance only · Overpayments refused — not accepted · Handoff: files &amp; GitHub repo transferred to the client, domain &amp; contact email in the client's name, no ties after handoff and no monthly maintenance plan · Updates after handoff are pay-per-update: $25 per small update batch when requested, premium site rework quoted separately before work, nothing for updates added to the build total · Business email <a href="mailto:captainweaselstales@gmail.com">captainweaselstales@gmail.com</a> · Discord/Bluesky @jamesmoon624</span>
+    <span>Opening week ends Dec 29, 2026: Ready Template $35 (regular $50) · Plus $70 (regular $100) · Front Door $150 (regular $200) · Main Site $637 (regular $850) · Premium $1,125 (regular $1,500) · Opening-week Ready Template &amp; Plus each include 2 scenes + 2 voice lines free · Front Door includes 1 doorway scene + 1 voice line · Main Site includes 4 scenes + 4 voice lines · Premium includes 8 scenes + 8 voice lines + theme music · Extras beyond included: animation $50/scene ($150 pack of 4) · tap audio $25/voice line ($75 pack of 4) · theme music $100 · galleries $150 each flat (plates/art, shirts/shop, character index, reviews — all four included in Premium, smaller tiers add $150 each) · analytics $25 setup ($50 setup + first report — pick one, never both) · Payment by Cash App to $captweasel19, exact amount only · 50% deposit starts work, balance before publish · Deposits non-refundable once work begins · No refunds on completed/published work · Exact deposit/balance only · Overpayments refused — not accepted · Handoff: files &amp; GitHub repo transferred to the client, domain &amp; contact email in the client's name, no ties after handoff and no monthly maintenance plan · Updates after handoff are pay-per-update: $25 per small update batch when requested, premium site rework quoted separately before work, nothing for updates added to the build total · Business email <a href="mailto:captainweaselstales@gmail.com">captainweaselstales@gmail.com</a> · Discord/Bluesky @jamesmoon624</span>
   </div>
 </footer>
 
@@ -687,6 +698,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
       if (kind === 'lines') pill.textContent = lines ? ('Included in ' + card.dataset.tier + ': ' + lines + ' voice line' + (lines === 1 ? '' : 's') + ' — already paid for in the tier price') : ('No voice lines included in ' + card.dataset.tier + ' — tap below to add');
       if (kind === 'theme') pill.textContent = themeIncluded ? ('Theme music included in ' + card.dataset.tier + ' — already paid for in the tier price') : ('Theme music not included in ' + card.dataset.tier + ' — add it for $100 if you want it');
       if (kind === 'galleries') pill.textContent = galleriesIncluded ? ('All four galleries included in ' + card.dataset.tier + ' — already paid for in the tier price, no $150 charges') : ('No galleries included in ' + card.dataset.tier + ' — tap below to add, $150 each flat');
+      if (kind === 'analytics') pill.textContent = 'Analytics is not included in any tier — $25 setup, or $50 setup plus your first report. Pick one; tapping one unpicks the other.';
     });
 
     var chosen = [];
@@ -772,6 +784,9 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     } else {
       inquiryLines.push('Extras: none');
     }
+    if (chosen.some(function(c){ return c.name.indexOf('Analytics') === 0; })) {
+      inquiryLines.push('Analytics: hidden visitor counter (visits, where readers came from, country, device — no names), dashboard handed over in my name with the site. Only one analytics option is in my total.');
+    }
     inquiryLines.push('Updates after handoff: pay-per-update only — no monthly maintenance plan, no charge today. A small update batch is $25 when I ask for one; premium site rework is quoted separately and agreed before any work.');
     inquiryLines.push('');
     inquiryLines.push('Build total ' + money(total) + ' — ' + money(half) + ' deposit to start, ' + money(half) + ' balance before publish. No update fee is in that total.');
@@ -797,7 +812,14 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 
   addonOpts.forEach(function(opt){
     opt.addEventListener('click', function(){
-      opt.setAttribute('aria-pressed', opt.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+      var turningOn = opt.getAttribute('aria-pressed') !== 'true';
+      if (turningOn && opt.dataset.kind === 'analytics') {
+        // The two analytics options are alternatives — never charge both.
+        addonOpts.forEach(function(other){
+          if (other !== opt && other.dataset.kind === 'analytics') other.setAttribute('aria-pressed', 'false');
+        });
+      }
+      opt.setAttribute('aria-pressed', turningOn ? 'true' : 'false');
       update();
     });
   });
