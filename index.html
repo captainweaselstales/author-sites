@@ -145,6 +145,8 @@ h2{font-size:clamp(2rem,5.4vw,3.1rem);font-weight:700;margin-bottom:12px}
 textarea{width:100%;min-height:260px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);padding:14px;font:inherit;font-size:.95rem;resize:vertical;margin:16px 0 12px}
 .copy-btn{width:100%;border:0;border-radius:999px;background:linear-gradient(135deg,#f0bc5e,#c97b2d);color:#241503;font-weight:800;padding:14px}
 .copied{color:var(--teal);font-weight:800;min-height:1.4em;margin:8px 0 0;text-align:center}
+#packet{scroll-margin-top:24px}
+#copyBtn{scroll-margin-bottom:190px}
 
 /* PROCESS + RULES */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -219,7 +221,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 @media (max-width:860px){
   .defs{grid-template-columns:1fr 1fr}
   .order-steps{grid-template-columns:1fr 1fr}
-  body{padding-bottom:calc(132px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  body{padding-bottom:calc(176px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
 @media (max-width:520px){
   .defs,.order-steps{grid-template-columns:1fr}
@@ -334,7 +336,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     </div>
     <span class="step-tag">Step 1 — tap Choose on one tier</span>
     <div class="tiers" id="tierGrid">
-      <article class="tier" data-tier="Ready Template" data-price="35" data-regular="50" data-scenes="2" data-lines="2" data-theme="0">
+      <article class="tier selected" data-tier="Ready Template" data-price="35" data-regular="50" data-scenes="2" data-lines="2" data-theme="0">
         <h3>Ready Template</h3>
         <p class="who">A ready one-page author template — you fill it in.</p>
         <div class="price"><s class="was">$50</s>$35 <small>opening week</small></div>
@@ -391,7 +393,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
         <button class="pick" type="button">Choose Main Site</button>
       </article>
 
-      <article class="tier featured selected" data-tier="Premium" data-price="1125" data-regular="1500" data-scenes="8" data-lines="8" data-theme="1" data-galleries="1">
+      <article class="tier featured" data-tier="Premium" data-price="1125" data-regular="1500" data-scenes="8" data-lines="8" data-theme="1" data-galleries="1">
         <span class="flag">Our site is this</span>
         <h3>Premium</h3>
         <p class="who">Main site + door + every gallery. The Starless Forge site is the sample.</p>
@@ -538,10 +540,10 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
         <h3>Your packet — exactly what you're ordering</h3>
         <div class="item-lines" id="itemLines"></div>
         <div class="summary-line"><span>Extras subtotal</span><span id="sumAddons">None</span></div>
-        <div class="summary-line"><span>Build total</span><span id="sumTotal">$1,125</span></div>
+        <div class="summary-line"><span>Build total</span><span id="sumTotal">$35</span></div>
         <div class="summary-line"><span>Updates after handoff (pay-per-update — not in build total)</span><span>$25 per small batch · premium rework quoted</span></div>
-        <div class="summary-line"><span>Deposit to start (50%)</span><span id="sumDeposit">$562.50</span></div>
-        <div class="summary-line"><span>Balance</span><span id="sumBalance">$562.50 before publish</span></div>
+        <div class="summary-line"><span>Deposit to start (50%)</span><span id="sumDeposit">$17.50</span></div>
+        <div class="summary-line"><span>Balance</span><span id="sumBalance">$17.50 before publish</span></div>
         <label for="inquiry" style="font-weight:800;display:block;margin-top:16px">Copy-ready inquiry</label>
         <textarea id="inquiry" readonly></textarea>
         <button class="copy-btn" id="copyBtn" type="button">Copy inquiry</button>
@@ -634,8 +636,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 
 <div class="order-bar" aria-label="Your order so far">
   <div class="wrap order-bar-in">
-    <div class="order-bar-text" id="orderBarText">Your order: <b>Premium</b></div>
-    <div class="order-bar-total" id="orderBarTotal">$1,125</div>
+    <div class="order-bar-text" id="orderBarText">Your order: <b>Ready Template</b></div>
+    <div class="order-bar-total" id="orderBarTotal">$35</div>
     <a href="#packet">See packet ↓</a>
   </div>
 </div>
@@ -830,8 +832,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 
   select(document.querySelector('.tier.selected'));
 
-  function copyText(text, el, msg){
-    function done(){ el.textContent = msg; setTimeout(function(){ el.textContent=''; }, 3500); }
+  function copyText(text, el, msg, btn){
+    function done(){ el.textContent = msg; if(btn){ var old=btn.textContent; btn.textContent='Copied \u2713'; setTimeout(function(){ btn.textContent=old; }, 8000); } setTimeout(function(){ el.textContent=''; }, 8000); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
     } else { fallback(); }
@@ -845,7 +847,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
   }
 
   document.getElementById('copyBtn').addEventListener('click', function(){
-    copyText(inquiry.value, document.getElementById('copied'), 'Copied — email it to captainweaselstales@gmail.com or paste it to us on Discord or Bluesky @jamesmoon624.');
+    copyText(inquiry.value, document.getElementById('copied'), '\u2713 Copied — email it to captainweaselstales@gmail.com or paste it to us on Discord or Bluesky @jamesmoon624.', this);
   });
   document.getElementById('copyHandle').addEventListener('click', function(){
     copyText('@jamesmoon624', document.getElementById('handleCopied'), 'Handle copied: @jamesmoon624');
