@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Author Websites — James Moon with Marlowe</title>
-<meta name="description" content="Animated author websites with living galleries, tap audio, and every shelf wired. Opening week through Dec 29, 2026: Ready template $35 (regular $50) · Template plus $70 (regular $100) · Front door $150 (regular $200) · Main site $637 (regular $850) · Premium $1,125 (regular $1,500). Opening-week Ready Template and Ready Template Plus each include 2 animated scenes + 2 voice lines free. Main Site includes 4 scenes + 4 voice lines; Premium includes 8 scenes + 8 voice lines + theme music. Extras: animation $50/scene ($150 pack of 4), tap audio $25/voice line ($75 pack of 4), theme music $100. Payment by Cash App to $captweasel19, exact amount only. 50% deposit starts work, balance before publish. Deposits non-refundable once work begins; no refunds on completed/published work. Business email: captainweaselstales@gmail.com.">
+<meta name="description" content="Animated author websites with living galleries, tap audio, and every shelf wired. Opening week through Dec 29, 2026: Ready template $35 (regular $50) · Template plus $70 (regular $100) · Front door $150 (regular $200) · Main site $637 (regular $850) · Premium $1,125 (regular $1,500). Opening-week Ready Template and Ready Template Plus each include 2 animated scenes + 2 voice lines free. Main Site includes 4 scenes + 4 voice lines; Premium includes 8 scenes + 8 voice lines + theme music. Extras: animation $50/scene ($150 pack of 4), tap audio $25/voice line ($75 pack of 4), theme music $100. Payment by Cash App to $captweasel19, exact amount only. 50% deposit starts work, balance before publish. Deposits non-refundable once work begins; no refunds on completed/published work. Handoff: site files and GitHub repo transferred to the client, domain and contact email in the client's name, no ties after handoff unless optional maintenance is chosen — $25/month small updates or $50/month galleries/new chapters, cancel anytime, billed monthly separate from the build total. Business email: captainweaselstales@gmail.com.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -114,6 +114,26 @@ h2{font-size:clamp(2rem,5.4vw,3.1rem);font-weight:700;margin-bottom:12px}
 .bundle-note{margin:18px 0 0;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 22px;font-size:1.02rem}
 .bundle-note b{color:var(--copper)}
 
+/* MAINTENANCE + HANDOFF */
+.maint{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.maint-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(29,36,51,.07)}
+.maint-card h3{font-size:1.9rem}
+.maint-card .who{color:var(--muted);margin:6px 0 14px}
+.maint-card ul{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:9px}
+.maint-card li{padding-left:26px;position:relative}
+.maint-card li::before{content:"✦";position:absolute;left:2px;color:var(--copper)}
+.maint-card.selected{border:2px solid var(--copper2);box-shadow:var(--shadow)}
+.maint-card.selected .pick{background:var(--copper);color:#fff8ea}
+@media (prefers-color-scheme:dark){.maint-card.selected .pick{color:#241503}}
+.handoff{margin-top:18px;background:var(--night);color:#f2ead8;border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.handoff h3{font-size:1.75rem;color:#f7efdc;margin-bottom:8px}
+.handoff>p{color:#cfc7b4;margin:0 0 16px;max-width:46em}
+.handoff ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.handoff li{padding-left:26px;position:relative;color:#cfc7b4}
+.handoff li::before{content:"✦";position:absolute;left:2px;color:var(--gold)}
+.handoff li b{color:#f7efdc}
+@media (max-width:860px){.handoff ul{grid-template-columns:1fr}}
+
 /* PACKET */
 .packet{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
@@ -209,7 +229,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
   .order-bar a{padding:10px 13px}
 }
 @media (max-width:860px){
-  .tiers,.packet,.proof,.addons,.pay-panel{grid-template-columns:1fr}
+  .tiers,.packet,.proof,.addons,.pay-panel,.maint{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .rules{grid-template-columns:1fr 1fr}
   .tiles{grid-template-columns:1fr 1fr}
@@ -248,6 +268,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
       <span><s>$850</s><b>$637</b>Main site</span>
       <span><s>$1,500</s><b>$1,125</b>Premium</span>
       <span class="sale-end">Opening week ends Dec 29, 2026 · Ready Templates throw in 2 scenes + 2 voice lines free</span>
+      <span>Optional maintenance <b>$25–$50</b>/month · cancel anytime</span>
       <span>Cash App · exact amount only</span>
       <span>50% deposit to start · No refunds once work begins</span>
     </div>
@@ -293,6 +314,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     <div class="def"><b>Packet</b><span>Your order summary at the bottom of this page, plus a ready-to-copy message naming exactly what you picked and what it costs.</span></div>
     <div class="def"><b>Included</b><span>Already in the tier price. You do not tap or pay extra for included scenes and lines.</span></div>
     <div class="def"><b>Extra</b><span>More scenes or lines than your tier includes. Extras are the only add-ons you pay for.</span></div>
+    <div class="def"><b>Handoff</b><span>When we hand the site over, the files and repo move to your account and the domain and contact email are in your name. After that it is yours, with no ties to us.</span></div>
+    <div class="def"><b>Maintenance</b><span>Optional monthly upkeep after handoff, only if you want us to keep making updates for you. Cancel anytime.</span></div>
   </div>
 </section>
 
@@ -302,7 +325,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     <p class="sub">Opening week: 30% off the small templates, 25% off the bigger builds, through Dec 29, 2026. Prices are flat — 50% deposit starts work, balance before publish. Deposits are non-refundable once work begins, and there are no refunds on completed or published work.</p>
     <div class="order-steps" aria-label="How to order on this page">
       <div class="order-step"><span class="on">1</span><b>Pick one tier</b><span>Tap “Choose” on one card below. That is your base price, and its included scenes and lines come with it automatically.</span></div>
-      <div class="order-step"><span class="on">2</span><b>Add extras only if you want more</b><span>In Step 2, tap an add-on only for scenes or lines beyond what your tier already includes. Each tap adds that price.</span></div>
+      <div class="order-step"><span class="on">2</span><b>Add extras only if you want more</b><span>In Step 2, tap an add-on only for scenes or lines beyond what your tier already includes. Each tap adds that price. Optional monthly maintenance is picked right after — it is separate from the build total.</span></div>
       <div class="order-step"><span class="on">3</span><b>Check your packet</b><span>The bar at the bottom and the packet name every item and the total, so you can see exactly what you are ordering.</span></div>
       <div class="order-step"><span class="on">4</span><b>Copy &amp; send</b><span>Copy the inquiry in your packet and email or message it to us. 50% deposit starts work.</span></div>
     </div>
@@ -420,6 +443,63 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     <p class="bundle-note" id="bundleNote"></p>
   </section>
 
+  <section id="maintenance" aria-labelledby="maintenance-h">
+    <p class="kicker">After handoff — optional</p>
+    <h2 id="maintenance-h">Maintenance, only if you want us to keep the keys</h2>
+    <p class="sub">Your site is handed over to you either way — see the handoff terms below. Maintenance is only for authors who would rather we keep making the updates. It is <b>monthly, separate from your build total and deposit</b>, and you can <b>cancel anytime</b>.</p>
+    <span class="step-tag">Optional — tap one · monthly, not added to the build total</span>
+    <div class="maint" id="maintGrid">
+      <article class="maint-card selected" data-maint="No maintenance" data-maint-price="0">
+        <h3>No maintenance</h3>
+        <p class="who">The plain handoff. The house is fully yours.</p>
+        <div class="price">$0 <small>/ month</small></div>
+        <ul>
+          <li>Files &amp; repo transferred to you</li>
+          <li>Domain &amp; contact email in your name</li>
+          <li>We keep no login after handoff</li>
+          <li>You (or anyone you hire) make future updates</li>
+        </ul>
+        <button class="pick maint-pick" type="button" aria-pressed="true">✓ No maintenance chosen</button>
+      </article>
+      <article class="maint-card" data-maint="Maintenance — small updates" data-maint-price="25">
+        <h3>Small updates</h3>
+        <p class="who">We keep the small things current for you.</p>
+        <div class="price">$25 <small>/ month</small></div>
+        <ul>
+          <li>Link and shelf changes</li>
+          <li>Blurb, bio &amp; contact tweaks</li>
+          <li>Price, date &amp; announcement updates</li>
+          <li>Cancel anytime — then access ends and the site is simply yours</li>
+        </ul>
+        <button class="pick maint-pick" type="button" aria-pressed="false">Choose small updates</button>
+      </article>
+      <article class="maint-card" data-maint="Maintenance — galleries &amp; new chapters" data-maint-price="50">
+        <h3>Galleries &amp; new chapters</h3>
+        <p class="who">For a house that keeps growing.</p>
+        <div class="price">$50 <small>/ month</small></div>
+        <ul>
+          <li>Everything in small updates</li>
+          <li>New plates hung in your galleries</li>
+          <li>New chapter pages &amp; read links added</li>
+          <li>New reviews added to your reviews gallery</li>
+          <li>Cancel anytime — then access ends and the site is simply yours</li>
+        </ul>
+        <button class="pick maint-pick" type="button" aria-pressed="false">Choose galleries &amp; new chapters</button>
+      </article>
+    </div>
+    <p class="bundle-note" id="maintNote" aria-live="polite"></p>
+    <div class="handoff">
+      <h3>Handoff, plain</h3>
+      <p>Once your balance is paid and the site is published and verified live, we hand it over. It becomes yours — not rented from us, not tied to us.</p>
+      <ul>
+        <li><b>Files are yours</b> — you get the site files, and the GitHub repo is transferred to your account.</li>
+        <li><b>Domain is yours</b> — registered in your name, under your account.</li>
+        <li><b>Email is yours</b> — the contact email on the site is changed to yours.</li>
+        <li><b>No ties after handoff</b> — we keep no login and no claim on the site, unless you choose maintenance above. If you do, we keep access only to make your updates, and that access ends when you cancel.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="packet" aria-labelledby="send-h">
     <p class="kicker">What we need from you</p>
     <h2 id="send-h">You bring the words. We build the house.</h2>
@@ -439,7 +519,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
         <h3>Your packet — exactly what you're ordering</h3>
         <div class="item-lines" id="itemLines"></div>
         <div class="summary-line"><span>Extras subtotal</span><span id="sumAddons">None</span></div>
-        <div class="summary-line"><span>Total</span><span id="sumTotal">$1,125</span></div>
+        <div class="summary-line"><span>Build total</span><span id="sumTotal">$1,125</span></div>
+        <div class="summary-line"><span>Maintenance (monthly, separate — not in build total)</span><span id="sumMaint">None — $0/month</span></div>
         <div class="summary-line"><span>Deposit to start (50%)</span><span id="sumDeposit">$562.50</span></div>
         <div class="summary-line"><span>Balance</span><span id="sumBalance">$562.50 before publish</span></div>
         <label for="inquiry" style="font-weight:800;display:block;margin-top:16px">Copy-ready inquiry</label>
@@ -472,6 +553,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
         <li><b>Exact amount only</b> — no overpayments. Overpayments are refused and will not be accepted.</li>
         <li><b>Deposits non-refundable</b> once work begins.</li>
         <li><b>No refunds</b> on completed or published work.</li>
+        <li><b>Maintenance is separate</b> — if you choose it, $25/month for small updates or $50/month for galleries/new chapters, billed monthly apart from the build total. Cancel anytime.</li>
       </ul>
     </div>
   </section>
@@ -483,7 +565,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
       <div class="step"><div class="n">1</div><h3>You pick &amp; send</h3><p>Choose a tier, send your cover, copy, and links. 50% deposit starts work — and deposits are non-refundable once work begins.</p></div>
       <div class="step"><div class="n">2</div><h3>We build</h3><p>James and Marlowe build your door, galleries, and wiring around your exact words.</p></div>
       <div class="step"><div class="n">3</div><h3>You preview</h3><p>You walk the house before it publishes. Nothing goes live without your yes, and the balance is due before publish.</p></div>
-      <div class="step"><div class="n">4</div><h3>Verified live</h3><p>Balance paid, we publish, then check every link and tap on the public page and hand you the door. No refunds on completed or published work.</p></div>
+      <div class="step"><div class="n">4</div><h3>Verified live &amp; handed over</h3><p>Balance paid, we publish, then check every link and tap on the public page. Then the files and repo transfer to your account, the domain and contact email are yours, and we keep no login — unless you chose optional maintenance. No refunds on completed or published work.</p></div>
     </div>
   </section>
 
@@ -499,6 +581,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
       <div class="rule"><h3>Payment policy</h3><p>50% deposit starts work, balance before publish. Exact deposit and exact balance only — no surprise line items.</p></div>
       <div class="rule"><h3>No refunds</h3><p>Deposits are non-refundable once work begins. No refunds on completed or published work.</p></div>
       <div class="rule"><h3>No overpayments</h3><p>Exact amount only. Overpayments are refused and will not be accepted.</p></div>
+      <div class="rule"><h3>Your house, your keys</h3><p>At handoff the files and GitHub repo transfer to your account, the domain is registered in your name, and the contact email is changed to yours. No ties after handoff.</p></div>
+      <div class="rule"><h3>Maintenance is optional</h3><p>$25/month for small updates or $50/month for galleries and new chapters, billed monthly separate from the build. Cancel anytime; our access ends when you do.</p></div>
     </div>
   </section>
 
@@ -540,7 +624,7 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 <footer>
   <div class="wrap">
     <span>Author websites by <b>James Moon with Marlowe</b> (AI co-author, disclosed).</span>
-    <span>Opening week ends Dec 29, 2026: Ready Template $35 (regular $50) · Plus $70 (regular $100) · Front Door $150 (regular $200) · Main Site $637 (regular $850) · Premium $1,125 (regular $1,500) · Opening-week Ready Template &amp; Plus each include 2 scenes + 2 voice lines free · Front Door includes 1 doorway scene + 1 voice line · Main Site includes 4 scenes + 4 voice lines · Premium includes 8 scenes + 8 voice lines + theme music · Extras beyond included: animation $50/scene ($150 pack of 4) · tap audio $25/voice line ($75 pack of 4) · theme music $100 · Payment by Cash App to $captweasel19, exact amount only · 50% deposit starts work, balance before publish · Deposits non-refundable once work begins · No refunds on completed/published work · Exact deposit/balance only · Overpayments refused — not accepted · Business email <a href="mailto:captainweaselstales@gmail.com">captainweaselstales@gmail.com</a> · Discord/Bluesky @jamesmoon624</span>
+    <span>Opening week ends Dec 29, 2026: Ready Template $35 (regular $50) · Plus $70 (regular $100) · Front Door $150 (regular $200) · Main Site $637 (regular $850) · Premium $1,125 (regular $1,500) · Opening-week Ready Template &amp; Plus each include 2 scenes + 2 voice lines free · Front Door includes 1 doorway scene + 1 voice line · Main Site includes 4 scenes + 4 voice lines · Premium includes 8 scenes + 8 voice lines + theme music · Extras beyond included: animation $50/scene ($150 pack of 4) · tap audio $25/voice line ($75 pack of 4) · theme music $100 · Payment by Cash App to $captweasel19, exact amount only · 50% deposit starts work, balance before publish · Deposits non-refundable once work begins · No refunds on completed/published work · Exact deposit/balance only · Overpayments refused — not accepted · Handoff: files &amp; GitHub repo transferred to the client, domain &amp; contact email in the client's name, no ties after handoff unless optional maintenance is chosen · Optional maintenance $25/month small updates or $50/month galleries/new chapters, cancel anytime, billed monthly separate from the build total · Business email <a href="mailto:captainweaselstales@gmail.com">captainweaselstales@gmail.com</a> · Discord/Bluesky @jamesmoon624</span>
   </div>
 </footer>
 
@@ -557,7 +641,11 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
   var bundleNote = document.getElementById('bundleNote');
   var inquiry = document.getElementById('inquiry');
   var addonOpts = document.querySelectorAll('.addon-opt');
+  var maintCards = document.querySelectorAll('.maint-card');
+  var maintNote = document.getElementById('maintNote');
+  var sumMaint = document.getElementById('sumMaint');
   var currentTier = null;
+  var currentMaint = document.querySelector('.maint-card.selected');
 
   function money(n){ return '$' + n.toLocaleString('en-US', {minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2}); }
 
@@ -628,9 +716,19 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     chosen.forEach(function(c){
       html += '<div class="item-line"><span>' + c.name + '<small>Extra you tapped to add in Step 2</small></span><span>' + money(c.price) + '</span></div>';
     });
+    var maintPrice = parseInt(currentMaint.dataset.maintPrice, 10) || 0;
+    if (maintPrice) {
+      html += '<div class="item-line"><span>' + currentMaint.dataset.maint + '<small>Optional monthly upkeep after handoff — billed monthly, separate from the build total. Cancel anytime.</small></span><span>' + money(maintPrice) + '/month</span></div>';
+    } else {
+      html += '<div class="item-line free"><span>No maintenance<small>Plain handoff — files and repo transferred to you, domain and email yours, no ties after handoff</small></span><span>$0/month</span></div>';
+    }
     itemLines.innerHTML = html;
 
     sumAddons.textContent = chosen.length ? money(addonTotal) : 'None — $0';
+    sumMaint.textContent = maintPrice ? (money(maintPrice) + '/month — cancel anytime') : 'None — $0/month';
+    maintNote.innerHTML = maintPrice
+      ? '<b>You picked ' + currentMaint.dataset.maint.toLowerCase() + ' at ' + money(maintPrice) + '/month.</b> That is billed monthly after handoff, separate from your ' + money(total) + ' build total and deposit, and you can cancel anytime. When you cancel, our access ends and the site is simply yours.'
+      : '<b>No maintenance picked — that is the plain handoff.</b> The files and repo transfer to your account, the domain and contact email are in your name, and we keep no login. If you later want us to make updates, maintenance is $25/month for small updates or $50/month for galleries and new chapters, cancel anytime.';
     sumTotal.textContent = money(total);
     sumDeposit.textContent = money(half);
     sumBalance.textContent = money(half) + ' before publish';
@@ -642,7 +740,8 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     var extrasText = chosen.length ? chosen.map(function(c){ return c.name + ' ' + money(c.price); }).join(' · ') : 'no extras';
     orderBarText.innerHTML = 'Your order: <b>' + card.dataset.tier + ' ' + money(price) + '</b>' +
       (included.length ? ' · Included: ' + included.join(' + ') : ' · Nothing included') +
-      ' · Extras: ' + extrasText;
+      ' · Extras: ' + extrasText +
+      ' · Maintenance: ' + (maintPrice ? money(maintPrice) + '/month' : 'none');
     orderBarTotal.textContent = money(total);
 
     var inquiryLines = [];
@@ -663,15 +762,18 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
     } else {
       inquiryLines.push('Extras: none');
     }
+    inquiryLines.push(maintPrice
+      ? 'Maintenance: ' + currentMaint.dataset.maint + ' — ' + money(maintPrice) + '/month after handoff, billed monthly separate from the build total, cancel anytime.'
+      : 'Maintenance: none — plain handoff, no monthly fee.');
     inquiryLines.push('');
-    inquiryLines.push('Total ' + money(total) + ' — ' + money(half) + ' deposit to start, ' + money(half) + ' balance before publish.');
+    inquiryLines.push('Build total ' + money(total) + ' — ' + money(half) + ' deposit to start, ' + money(half) + ' balance before publish.' + (maintPrice ? ' Maintenance (' + money(maintPrice) + '/month) is separate and not in that total.' : ''));
     inquiryLines.push('');
     inquiryLines.push('My book: ');
     inquiryLines.push('My shelves / read-buy links: ');
     inquiryLines.push('Art or plates to hang: ');
     inquiryLines.push('Best contact: ');
     inquiryLines.push('');
-    inquiryLines.push('I understand: exact copy from me, preview before publish, verified live, AI disclosed, no manuscript needed. Payment: Cash App to $captweasel19, exact amount only; 50% deposit starts work, balance before publish; deposits are non-refundable once work begins; no refunds on completed or published work; exact deposit/balance only; overpayments are refused and will not be accepted.');
+    inquiryLines.push('I understand: exact copy from me, preview before publish, verified live, AI disclosed, no manuscript needed. Handoff: site files and GitHub repo transferred to my account, domain and contact email in my name, no ties after handoff unless I chose maintenance above (cancel anytime; access ends when I cancel). Payment: Cash App to $captweasel19, exact amount only; 50% deposit starts work, balance before publish; deposits are non-refundable once work begins; no refunds on completed or published work; exact deposit/balance only; overpayments are refused and will not be accepted.');
     inquiry.value = inquiryLines.join('\n');
   }
 
@@ -694,6 +796,20 @@ body{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom
 
   tiers.forEach(function(card){
     card.querySelector('.pick').addEventListener('click', function(){ select(card); });
+  });
+
+  maintCards.forEach(function(card){
+    card.querySelector('.maint-pick').addEventListener('click', function(){
+      currentMaint = card;
+      maintCards.forEach(function(c){
+        var on = c === card;
+        c.classList.toggle('selected', on);
+        var btn = c.querySelector('.maint-pick');
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        btn.textContent = on ? '✓ ' + c.dataset.maint + ' chosen' : 'Choose ' + c.dataset.maint.replace('Maintenance — ', '');
+      });
+      update();
+    });
   });
   select(document.querySelector('.tier.selected'));
 
